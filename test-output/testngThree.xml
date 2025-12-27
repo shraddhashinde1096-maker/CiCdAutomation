@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+	<parameter name = "URL" value= "www.google.com"/>
+	
+  <test name="groupsTestNg">
+   	<parameter name = "URL" value= "www.localvariable.com"/>
+   	<parameter name = "Enviroment" value= "local"/>
+
+   <classes>
+	  <class name="TestNGModule.Testngm"/>
+      <class name="maven.practice.demo.demoTwo"/>
+      <class name="maven.practice.demo.Testng"/>
+
+   </classes>
+   
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

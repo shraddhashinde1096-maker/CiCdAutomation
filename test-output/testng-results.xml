@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-27T13:36:43 IST" name="Default suite" finished-at="2025-12-27T13:37:00 IST" duration-ms="17008">
+    <groups>
+    </groups>
+    <test started-at="2025-12-27T13:36:43 IST" name="Default test" finished-at="2025-12-27T13:37:00 IST" duration-ms="17008">
+      <class name="rahulAccademy.StandaoneCase">
+        <test-method is-config="true" signature="initialLaunch()[pri:0, instance:rahulAccademy.StandaoneCase@62ddbd7e]" started-at="2025-12-27T13:36:43 IST" name="initialLaunch" finished-at="2025-12-27T13:36:47 IST" duration-ms="3910" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialLaunch -->
+        <test-method signature="SubmitOrder(java.util.HashMap)[pri:0, instance:rahulAccademy.StandaoneCase@62ddbd7e]" started-at="2025-12-27T13:36:47 IST" name="SubmitOrder" data-provider="getData" finished-at="2025-12-27T13:36:59 IST" duration-ms="12483" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Prodname=ZARA COAT 3, snapImange=OneScreen, passwrd=Qwerty@098, email=shraddhashinde1096@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SubmitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:rahulAccademy.StandaoneCase@62ddbd7e]" started-at="2025-12-27T13:36:59 IST" name="tearDown" finished-at="2025-12-27T13:37:00 IST" duration-ms="534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- rahulAccademy.StandaoneCase -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

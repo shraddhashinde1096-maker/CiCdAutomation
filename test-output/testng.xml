@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+	
+  <test name="DemoFortestNGone">
+    <classes>
+      <class name="TestNGModule.Testngm">
+	  </class>  
+      </classes>
+  </test> <!-- Test -->
+  
+  <test name="DemoFortestNGtwo">
+    <classes>
+      <class name="maven.practice.demo.demoTwo"/>
+      <class name="maven.practice.demo.Testng"/>
+
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

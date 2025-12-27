@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+	
+  <test name="DemoFortestNGone">
+    <packages>
+		<package name= "TestNGModule" />
+	</packages>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
